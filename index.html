@@ -947,7 +947,7 @@ function cook(f,r){if(!boat.stoveLit){boat.stoveLit=true;burnerFlame.visible=tru
   HOLD[f.id]--;S.sizzle();addLog('meal_'+r[0],'Galley: '+r[0],'« '+r[0]+' »',r[1]+'. '+r[2]);toast('Bon appétit! '+r[0])}
 function openGalley(){vn({...DAT.stove,ch:[DAT.stove.ch[0],['Cook your catch (cuisiner la pêche)',cookMenu],...DAT.stove.ch.slice(1),CL]})}
 
-const TRACKS=[ 'les vieux de la vieille.mp3', 'Les Prisons de Nantes.mp3', Tri Yann Ya quatre marins.mp3 ];
+const TRACKS=[ 'les vieux de la vieille.mp3', 'Les Prisons de Nantes.mp3', 'Tri Yann Ya quatre marins.mp3' ];
 const RAD={on:false,i:0,vol:.7,carried:false},radioPos=new THREE.Vector3(.55,.7,.45);
 const radioMesh=new THREE.Group();radioMesh.position.set(.55,.66,.45);radioMesh.rotation.y=Math.PI/2;CAB.add(radioMesh);
 bBox(.26,.16,.1,0,0,0,MAHOG,1,radioMesh);bBox(.12,.1,.02,-.05,-.005,-.055,DARK,0,radioMesh);bBox(.07,.04,.02,.07,.03,-.055,SM(0xe8d9a8,.5),0,radioMesh);bCyl(.015,.02,.09,-.02,-.055,BRZ,8,undefined,radioMesh).rotation.x=Math.PI/2;
